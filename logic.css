@@ -259,3 +259,33 @@ html.lk-easy em,html.lk-easy i{font-style:normal}
 .home-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:6px 0 16px;max-width:1120px}
 .home-cards:has(>a:only-child){max-width:72ch}
 .home-cards>a{margin:0!important;max-width:none!important;box-sizing:border-box}
+
+/* Unit 7: Habits that hinder thinking (Dec 2026) */
+.tl{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.tlc{flex:1 1 180px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);padding:8px 11px;font-size:15px;display:flex;flex-direction:column;gap:4px}
+.tlc .tlt{font:700 12px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tlc.dec{border-color:var(--hl);box-shadow:0 0 0 3px var(--hl)}
+.tlc.ev{border-color:var(--v-s);box-shadow:0 0 0 2px var(--v-s)}
+.tlb{align-self:flex-start;font:700 12px var(--font);border-radius:6px;padding:2px 7px;color:#111}
+.tlb.dec{background:var(--hl)}.tlb.ev{background:var(--v-s);color:#fff}
+.tla{align-self:center;font-size:22px;color:var(--muted)}
+.swapq{border-left:4px solid var(--v-p);background:var(--card2);padding:8px 12px;border-radius:0 8px 8px 0;max-width:72ch}
+.who2 .side{display:inline-block;font:700 14px var(--font);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 12px;color:#fff}
+.who2.us .side{background:var(--v-m)}.who2.them .side{background:var(--v-p)}
+.swapt{display:flex;flex-direction:column;gap:6px}.swapt .sr{border:1.5px solid var(--line);border-radius:10px;padding:8px 11px;background:var(--card)}.swapt .sr.diff{border-color:var(--warn);background:var(--warn-bg)}.swapt .sa{font-size:15px;margin:0 0 4px}.swapt .sw{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.swapt .us b{color:var(--v-m)}.swapt .th b{color:var(--v-p)}.swapt .vd{font-weight:700;margin-left:auto}
+.claim{font-size:20px;font-weight:600;max-width:60ch}
+.rungs{display:flex;flex-wrap:wrap;gap:8px}
+.rung{display:flex;flex-direction:column;gap:2px;flex:1 1 200px}
+.rung .small{font-weight:400}
+.mates{display:flex;flex-wrap:wrap;gap:8px}
+.mate{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:74px;opacity:.45;transition:opacity .3s}
+.mate.on{opacity:1}
+.mate .av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 18px var(--font)}
+.mate.you .av{background:var(--rj)}
+.mate .nm{font:700 13px var(--font)}.mate .ans{font:600 15px var(--font)}
+.bars2{display:flex;flex-direction:column;gap:6px;max-width:640px}
+.b2{display:grid;grid-template-columns:minmax(120px,220px) 1fr 48px;gap:8px;align-items:center;font-size:14px}
+.b2 .t{height:16px;border-radius:8px;background:var(--card2);overflow:hidden;border:1px solid var(--line)}
+.b2 .t i{display:block;height:100%;background:var(--rj)}
+.b2 .v{font:700 14px var(--mono);text-align:right}
+@media (max-width:520px){.tla{transform:rotate(90deg);width:100%;text-align:center}.b2{grid-template-columns:1fr 2fr 40px}}
